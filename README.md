@@ -33,6 +33,15 @@
   <img src="docs/imagens/tabelas.png" width="49%" alt="Tables and theorem blocks">
 </p>
 
+## Build slides with an AI assistant
+
+The project file is plain text, so you can ask an AI assistant such as Claude Code to build the presentation for you,
+and the slides show up in PowerTeX as soon as each one is saved:
+
+https://github.com/user-attachments/assets/50294a45-a8c4-482b-8483-0ddbcfb54a71
+
+The assistant only needs [LLM_INSTRUCTIONS.md](LLM_INSTRUCTIONS.md), the guide to the file format.
+
 ## Features
 
 **Text and formulas**

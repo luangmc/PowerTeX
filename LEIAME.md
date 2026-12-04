@@ -33,6 +33,15 @@
   <img src="docs/imagens/tabelas.png" width="49%" alt="Tabelas e blocos de teorema">
 </p>
 
+## Monte os slides com um assistente de IA
+
+O arquivo do projeto é texto simples: você pode pedir a um assistente de IA, como o Claude Code, que monte a
+apresentação, e os slides aparecem no PowerTeX assim que cada um é salvo:
+
+https://github.com/user-attachments/assets/50294a45-a8c4-482b-8483-0ddbcfb54a71
+
+O assistente só precisa do [LLM_INSTRUCTIONS.md](LLM_INSTRUCTIONS.md), o guia do formato do arquivo.
+
 ## Funcionalidades
 
 **Texto e fórmulas**
