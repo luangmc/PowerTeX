@@ -38,7 +38,9 @@
 O arquivo do projeto é texto simples: você pode pedir a um assistente de IA, como o Claude Code, que monte a
 apresentação, e os slides aparecem no PowerTeX assim que cada um é salvo:
 
-https://github.com/user-attachments/assets/50294a45-a8c4-482b-8483-0ddbcfb54a71
+<p align="center">
+  <img src="docs/imagens/demo.gif" width="100%" alt="Um assistente de IA montando uma apresentação no PowerTeX, slide por slide">
+</p>
 
 O assistente só precisa do [LLM_INSTRUCTIONS.md](LLM_INSTRUCTIONS.md), o guia do formato do arquivo.
 

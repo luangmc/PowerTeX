@@ -38,7 +38,9 @@
 The project file is plain text, so you can ask an AI assistant such as Claude Code to build the presentation for you,
 and the slides show up in PowerTeX as soon as each one is saved:
 
-https://github.com/user-attachments/assets/50294a45-a8c4-482b-8483-0ddbcfb54a71
+<p align="center">
+  <img src="docs/imagens/demo.gif" width="100%" alt="An AI assistant building a PowerTeX presentation, slide by slide">
+</p>
 
 The assistant only needs [LLM_INSTRUCTIONS.md](LLM_INSTRUCTIONS.md), the guide to the file format.
 
