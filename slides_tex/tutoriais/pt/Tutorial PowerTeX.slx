@@ -1,0 +1,3935 @@
+{
+ "versao": 1,
+ "largura": 960.0,
+ "altura": 540.0,
+ "tema": {
+  "fundo": "#ffffff",
+  "fonte": "Montserrat",
+  "cor_texto": "#1e293b",
+  "tamanho": 20.0,
+  "forma_preenchimento": "#dbeafe",
+  "forma_contorno": "#2563eb",
+  "cor_linha": "#0f172a",
+  "cor_marcador": "#2563eb",
+  "marcador": "",
+  "blocos": {
+   "padrao": {
+    "nome": "Bloco",
+    "cor_titulo": "#2563eb",
+    "cor_corpo": "#eff6ff"
+   },
+   "alerta": {
+    "nome": "Bloco de alerta",
+    "cor_titulo": "#dc2626",
+    "cor_corpo": "#fef2f2"
+   },
+   "exemplo": {
+    "nome": "Bloco de exemplo",
+    "cor_titulo": "#16a34a",
+    "cor_corpo": "#f0fdf4"
+   },
+   "definicao": {
+    "nome": "Definição",
+    "cor_titulo": "#1e3a8a",
+    "cor_corpo": "#eff6ff",
+    "italico": true
+   },
+   "teorema": {
+    "nome": "Teorema",
+    "cor_titulo": "#2563eb",
+    "cor_corpo": "#eff6ff",
+    "italico": true
+   },
+   "lema": {
+    "nome": "Lema",
+    "cor_titulo": "#2563eb",
+    "cor_corpo": "#eff6ff",
+    "italico": true
+   },
+   "corolario": {
+    "nome": "Corolário",
+    "cor_titulo": "#2563eb",
+    "cor_corpo": "#eff6ff",
+    "italico": true
+   },
+   "proposicao": {
+    "nome": "Proposição",
+    "cor_titulo": "#1e3a8a",
+    "cor_corpo": "#eff6ff",
+    "italico": true
+   }
+  },
+  "idioma": "pt"
+ },
+ "mestre": {
+  "id": "m",
+  "objetos": [
+   {
+    "id": "ptx_traco",
+    "tipo": "forma",
+    "x": 48,
+    "y": 92,
+    "w": 56,
+    "h": 5,
+    "rotacao": 0.0,
+    "props": {
+     "forma": "retarredondado",
+     "preenchimento": "#2563eb",
+     "sem_contorno": true,
+     "paragrafos": [
+      {
+       "alin": null,
+       "runs": []
+      }
+     ],
+     "raio": 2.5,
+     "contorno": "#1c4e9c",
+     "espessura": 2.0,
+     "tracejado": "continuo",
+     "fonte": "Arial",
+     "tamanho": 24.0,
+     "cor": "#000000",
+     "alin": "c"
+    }
+   }
+  ],
+  "fundo": null,
+  "sem_mestre": false,
+  "layout": ""
+ },
+ "numeracao": {
+  "ativa": true,
+  "posicao": "dir_baixo",
+  "inicio": 1,
+  "pular_capa": false,
+  "tamanho": 12.0,
+  "formato": "n",
+  "cor": "#64748b",
+  "fonte": "Montserrat",
+  "margem_x": 40.0,
+  "margem_y": 22.0
+ },
+ "estilos": {
+  "capa": {
+   "nome": "Capa",
+   "fundo": null,
+   "numerar": false,
+   "caixas": [
+    {
+     "papel": "titulo",
+     "x": 64,
+     "y": 160,
+     "w": 500,
+     "h": 104,
+     "tam": 40.0,
+     "alin": "e",
+     "negrito": true,
+     "cor": "#0f172a",
+     "fonte": "Montserrat",
+     "reduzir": true
+    },
+    {
+     "papel": "subtitulo",
+     "x": 64,
+     "y": 272,
+     "w": 500,
+     "h": 56,
+     "tam": 22.0,
+     "alin": "e",
+     "negrito": false,
+     "cor": "#64748b",
+     "fonte": "Montserrat",
+     "reduzir": true
+    },
+    {
+     "papel": "autor",
+     "x": 64,
+     "y": 380,
+     "w": 500,
+     "h": 28,
+     "tam": 18.0,
+     "alin": "e",
+     "negrito": true,
+     "cor": "#1e293b",
+     "fonte": "Montserrat"
+    },
+    {
+     "papel": "data",
+     "x": 64,
+     "y": 412,
+     "w": 500,
+     "h": 26,
+     "tam": 16.0,
+     "alin": "e",
+     "negrito": false,
+     "cor": "#64748b",
+     "fonte": "Montserrat"
+    }
+   ],
+   "mestre": {
+    "id": "estilo:capa",
+    "objetos": [
+     {
+      "id": "ptx_capa_traco",
+      "tipo": "forma",
+      "x": 64,
+      "y": 138,
+      "w": 56,
+      "h": 6,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "preenchimento": "#2563eb",
+       "sem_contorno": true,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "raio": 3.0,
+       "contorno": "#1c4e9c",
+       "espessura": 2.0,
+       "tracejado": "continuo",
+       "fonte": "Arial",
+       "tamanho": 24.0,
+       "cor": "#000000",
+       "alin": "c"
+      }
+     },
+     {
+      "id": "ptx_capa_degrau1",
+      "tipo": "forma",
+      "x": 600.0,
+      "y": 448.3,
+      "w": 38.5,
+      "h": 21.7,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 4.3,
+       "preenchimento": "#2563eb",
+       "contorno": "#ffffff",
+       "espessura": 3.9,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 70,
+       "tracejado": "continuo",
+       "fonte": "Arial",
+       "tamanho": 24.0,
+       "cor": "#000000",
+       "alin": "c"
+      }
+     },
+     {
+      "id": "ptx_capa_degrau2",
+      "tipo": "forma",
+      "x": 623.8,
+      "y": 419.775,
+      "w": 65.45,
+      "h": 36.75,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 7.4,
+       "preenchimento": "#2563eb",
+       "contorno": "#ffffff",
+       "espessura": 3.9,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 50,
+       "tracejado": "continuo",
+       "fonte": "Arial",
+       "tamanho": 24.0,
+       "cor": "#000000",
+       "alin": "c"
+      }
+     },
+     {
+      "id": "ptx_capa_degrau3",
+      "tipo": "forma",
+      "x": 664.4,
+      "y": 371.125,
+      "w": 111.3,
+      "h": 62.64999999999999,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 12.5,
+       "preenchimento": "#2563eb",
+       "contorno": "#ffffff",
+       "espessura": 3.9,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 25,
+       "tracejado": "continuo",
+       "fonte": "Arial",
+       "tamanho": 24.0,
+       "cor": "#000000",
+       "alin": "c"
+      }
+     },
+     {
+      "id": "ptx_capa_degrau4",
+      "tipo": "forma",
+      "x": 733.35,
+      "y": 288.525,
+      "w": 189.17499999999998,
+      "h": 106.39999999999999,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 21.3,
+       "preenchimento": "#2563eb",
+       "contorno": "#ffffff",
+       "espessura": 3.9,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "tracejado": "continuo",
+       "fonte": "Arial",
+       "tamanho": 24.0,
+       "cor": "#000000",
+       "alin": "c"
+      }
+     }
+    ],
+    "fundo": null,
+    "sem_mestre": false,
+    "layout": ""
+   }
+  },
+  "titulo_conteudo": {
+   "nome": "Título e conteúdo",
+   "fundo": null,
+   "numerar": true,
+   "caixas": [
+    {
+     "papel": "titulo",
+     "x": 48,
+     "y": 32,
+     "w": 864.0,
+     "h": 52,
+     "tam": 30.0,
+     "alin": "e",
+     "negrito": true,
+     "cor": "#0f172a",
+     "fonte": "Montserrat",
+     "reduzir": true
+    },
+    {
+     "papel": "corpo",
+     "x": 48,
+     "y": 118,
+     "w": 864.0,
+     "h": 366.0,
+     "tam": 20.0,
+     "alin": "e",
+     "negrito": false,
+     "cor": "",
+     "fonte": "Montserrat",
+     "lista": true,
+     "reduzir": true,
+     "recuo": 30,
+     "suspenso": 20
+    }
+   ],
+   "mestre": null
+  },
+  "secao": {
+   "nome": "Título da seção",
+   "fundo": "#2563eb",
+   "numerar": false,
+   "caixas": [
+    {
+     "papel": "titulo",
+     "x": 64,
+     "y": 190,
+     "w": 560,
+     "h": 110,
+     "tam": 40.0,
+     "alin": "e",
+     "negrito": true,
+     "cor": "#ffffff",
+     "fonte": "Montserrat",
+     "reduzir": true
+    },
+    {
+     "papel": "subtitulo",
+     "x": 64,
+     "y": 304,
+     "w": 560,
+     "h": 60,
+     "tam": 20.0,
+     "alin": "e",
+     "negrito": false,
+     "cor": "#dbeafe",
+     "fonte": "Montserrat",
+     "reduzir": true
+    }
+   ],
+   "mestre": {
+    "id": "estilo:secao",
+    "objetos": [
+     {
+      "id": "ptx_secao_degrau1",
+      "tipo": "forma",
+      "x": 640.0,
+      "y": 451.4,
+      "w": 33.0,
+      "h": 18.6,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 3.7,
+       "preenchimento": "#ffffff",
+       "contorno": "#2563eb",
+       "espessura": 3.3,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 70,
+       "tracejado": "continuo",
+       "fonte": "Arial",
+       "tamanho": 24.0,
+       "cor": "#000000",
+       "alin": "c"
+      }
+     },
+     {
+      "id": "ptx_secao_degrau2",
+      "tipo": "forma",
+      "x": 660.4,
+      "y": 426.95,
+      "w": 56.099999999999994,
+      "h": 31.5,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 6.3,
+       "preenchimento": "#ffffff",
+       "contorno": "#2563eb",
+       "espessura": 3.3,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 50,
+       "tracejado": "continuo",
+       "fonte": "Arial",
+       "tamanho": 24.0,
+       "cor": "#000000",
+       "alin": "c"
+      }
+     },
+     {
+      "id": "ptx_secao_degrau3",
+      "tipo": "forma",
+      "x": 695.2,
+      "y": 385.25,
+      "w": 95.4,
+      "h": 53.699999999999996,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 10.7,
+       "preenchimento": "#ffffff",
+       "contorno": "#2563eb",
+       "espessura": 3.3,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 25,
+       "tracejado": "continuo",
+       "fonte": "Arial",
+       "tamanho": 24.0,
+       "cor": "#000000",
+       "alin": "c"
+      }
+     },
+     {
+      "id": "ptx_secao_degrau4",
+      "tipo": "forma",
+      "x": 754.3,
+      "y": 314.45,
+      "w": 162.14999999999998,
+      "h": 91.19999999999999,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 18.2,
+       "preenchimento": "#ffffff",
+       "contorno": "#2563eb",
+       "espessura": 3.3,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "tracejado": "continuo",
+       "fonte": "Arial",
+       "tamanho": 24.0,
+       "cor": "#000000",
+       "alin": "c"
+      }
+     }
+    ],
+    "fundo": null,
+    "sem_mestre": false,
+    "layout": ""
+   }
+  },
+  "titulo": {
+   "nome": "Só o título",
+   "fundo": null,
+   "numerar": true,
+   "caixas": [
+    {
+     "papel": "titulo",
+     "x": 48,
+     "y": 32,
+     "w": 864.0,
+     "h": 52,
+     "tam": 30.0,
+     "alin": "e",
+     "negrito": true,
+     "cor": "#0f172a",
+     "fonte": "Montserrat",
+     "reduzir": true
+    }
+   ],
+   "mestre": null
+  },
+  "encerramento": {
+   "nome": "Encerramento",
+   "fundo": "#0f172a",
+   "numerar": false,
+   "caixas": [
+    {
+     "papel": "titulo",
+     "x": 80,
+     "y": 250,
+     "w": 800.0,
+     "h": 72,
+     "tam": 46.0,
+     "alin": "c",
+     "negrito": true,
+     "cor": "#ffffff",
+     "fonte": "Montserrat",
+     "reduzir": true
+    },
+    {
+     "papel": "subtitulo",
+     "x": 80,
+     "y": 330,
+     "w": 800.0,
+     "h": 40,
+     "tam": 20.0,
+     "alin": "c",
+     "negrito": false,
+     "cor": "#94a3b8",
+     "fonte": "Montserrat",
+     "reduzir": true
+    }
+   ],
+   "mestre": {
+    "id": "estilo:encerramento",
+    "objetos": [
+     {
+      "id": "ptx_fim_degrau1",
+      "tipo": "forma",
+      "x": 400.0,
+      "y": 139.46,
+      "w": 18.7,
+      "h": 10.54,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 2.1,
+       "preenchimento": "#2563eb",
+       "contorno": "#0f172a",
+       "espessura": 1.9,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 70,
+       "tracejado": "continuo",
+       "fonte": "Arial",
+       "tamanho": 24.0,
+       "cor": "#000000",
+       "alin": "c"
+      }
+     },
+     {
+      "id": "ptx_fim_degrau2",
+      "tipo": "forma",
+      "x": 411.56,
+      "y": 125.605,
+      "w": 31.79,
+      "h": 17.849999999999998,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 3.6,
+       "preenchimento": "#2563eb",
+       "contorno": "#0f172a",
+       "espessura": 1.9,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 50,
+       "tracejado": "continuo",
+       "fonte": "Arial",
+       "tamanho": 24.0,
+       "cor": "#000000",
+       "alin": "c"
+      }
+     },
+     {
+      "id": "ptx_fim_degrau3",
+      "tipo": "forma",
+      "x": 431.28,
+      "y": 101.975,
+      "w": 54.06,
+      "h": 30.429999999999996,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 6.1,
+       "preenchimento": "#2563eb",
+       "contorno": "#0f172a",
+       "espessura": 1.9,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 25,
+       "tracejado": "continuo",
+       "fonte": "Arial",
+       "tamanho": 24.0,
+       "cor": "#000000",
+       "alin": "c"
+      }
+     },
+     {
+      "id": "ptx_fim_degrau4",
+      "tipo": "forma",
+      "x": 464.77,
+      "y": 61.855000000000004,
+      "w": 91.88499999999999,
+      "h": 51.68,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 10.3,
+       "preenchimento": "#2563eb",
+       "contorno": "#0f172a",
+       "espessura": 1.9,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "tracejado": "continuo",
+       "fonte": "Arial",
+       "tamanho": 24.0,
+       "cor": "#000000",
+       "alin": "c"
+      }
+     }
+    ],
+    "fundo": null,
+    "sem_mestre": false,
+    "layout": ""
+   }
+  },
+  "branco": {
+   "nome": "Em branco",
+   "fundo": null,
+   "numerar": true,
+   "caixas": [],
+   "mestre": {
+    "id": "estilo:branco",
+    "objetos": [],
+    "fundo": null,
+    "sem_mestre": false,
+    "layout": ""
+   }
+  }
+ },
+ "slides": [
+  {
+   "id": "680c40010e",
+   "objetos": [
+    {
+     "id": "988bbbae5f",
+     "tipo": "texto",
+     "x": 64.0,
+     "y": 160.0,
+     "w": 500.0,
+     "h": 104.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 40.0,
+      "cor": "#0f172a",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Tutorial do PowerTeX",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "ded3276198",
+     "tipo": "texto",
+     "x": 64.0,
+     "y": 272.0,
+     "w": 500.0,
+     "h": 56.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 22.0,
+      "cor": "#64748b",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Slides com LaTeX de verdade, montados com o mouse"
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "subtitulo",
+      "ajuste": "reduzir"
+     }
+    },
+    {
+     "id": "9dab536e2f",
+     "tipo": "texto",
+     "x": 64.0,
+     "y": 380.0,
+     "w": 500.0,
+     "h": 28.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 18.0,
+      "cor": "#1e293b",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Comece por aqui",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "autor",
+      "ajuste": "caixa",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "440fd6d2e8",
+     "tipo": "texto",
+     "x": 64.0,
+     "y": 412.0,
+     "w": 500.0,
+     "h": 26.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 16.0,
+      "cor": "#64748b",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Aperte F5 para apresentar"
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "data",
+      "ajuste": "caixa"
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "capa"
+  },
+  {
+   "id": "9db804f476",
+   "objetos": [
+    {
+     "id": "5b2ec65f92",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 32.0,
+     "w": 864.0,
+     "h": 52.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 30.0,
+      "cor": "#0f172a",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "O que é o PowerTeX?",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "b1cef802f9",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 118.0,
+     "w": 864.0,
+     "h": 366.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 20.0,
+      "cor": "#1e293b",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Um editor de slides visual: você posiciona caixas, imagens e formas com o mouse."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 8
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Todo texto é composto pelo LaTeX (XeLaTeX), então fórmulas como $\\nabla \\cdot \\mathbf{E} = \\rho/\\varepsilon_0$ saem perfeitas."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 8
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "O PDF exportado é vetorial e com o texto selecionável. O que você vê na tela é o que sai no PDF."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 8
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Cada projeto é uma pasta com um arquivo "
+         },
+         {
+          "t": ".slx",
+          "b": true
+         },
+         {
+          "t": " (texto simples, em JSON) e as suas figuras."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 8
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Este tutorial é um projeto comum: edite, apague e experimente à vontade.",
+          "b": true,
+          "cor": "#2563eb"
+         }
+        ],
+        "lista": "marcador"
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "corpo",
+      "ajuste": "reduzir"
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "titulo_conteudo"
+  },
+  {
+   "id": "b824518221",
+   "objetos": [
+    {
+     "id": "79cb0cb70e",
+     "tipo": "texto",
+     "x": 64.0,
+     "y": 190.0,
+     "w": 560.0,
+     "h": 110.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 40.0,
+      "cor": "#ffffff",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Texto e fórmulas",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "e9ec82795c",
+     "tipo": "texto",
+     "x": 64.0,
+     "y": 304.0,
+     "w": 560.0,
+     "h": 60.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 20.0,
+      "cor": "#dbeafe",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Caixas de texto, formatação, equações e listas"
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "subtitulo",
+      "ajuste": "reduzir"
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "secao"
+  },
+  {
+   "id": "46a9552d4e",
+   "objetos": [
+    {
+     "id": "f6ec9c60dc",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 32.0,
+     "w": 864.0,
+     "h": 52.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 30.0,
+      "cor": "#0f172a",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Caixas de texto",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "09d8fcf83b",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 118.0,
+     "w": 480,
+     "h": 360,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 20.0,
+      "cor": "#1e293b",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Botão "
+         },
+         {
+          "t": "Texto",
+          "b": true
+         },
+         {
+          "t": ": clique ou arraste no slide."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Duplo clique numa caixa edita o texto; Esc termina."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Selecione um trecho e use a barra: fonte, tamanho, cor, alinhamento."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Mais fontes…",
+          "b": true
+         },
+         {
+          "t": " na lista de fontes: mais de 120 fontes do LaTeX (o MiKTeX baixa sozinho)."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Ctrl+B / Ctrl+I / Ctrl+U: "
+         },
+         {
+          "t": "negrito, itálico, sublinhado."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Ctrl+.  /  Ctrl+, : "
+         },
+         {
+          "t": "sobrescrito e subscrito."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Ctrl+K: "
+         },
+         {
+          "t": "link (clicável no PDF)."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Ctrl+Shift+V: "
+         },
+         {
+          "t": "colar sem formatação."
+         }
+        ],
+        "lista": "marcador"
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "corpo",
+      "ajuste": "reduzir"
+     }
+    },
+    {
+     "id": "demo_texto_fundo",
+     "tipo": "forma",
+     "x": 560,
+     "y": 130,
+     "w": 352,
+     "h": 300,
+     "rotacao": 0.0,
+     "props": {
+      "forma": "retarredondado",
+      "raio": 18.0,
+      "preenchimento": "#f8fafc",
+      "contorno": "#cbd5e1",
+      "espessura": 1.0,
+      "tracejado": "continuo",
+      "fonte": "Montserrat",
+      "tamanho": 18.0,
+      "cor": "#1e293b",
+      "alin": "c",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": []
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "valin": "m"
+     }
+    },
+    {
+     "id": "demo_texto",
+     "tipo": "texto",
+     "x": 580,
+     "y": 145,
+     "w": 312,
+     "h": 40,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 18.0,
+      "cor": "#1e293b",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Experimente aqui:",
+          "b": true,
+          "cor": "#2563eb"
+         }
+        ],
+        "depois": 10
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "negrito",
+          "b": true
+         },
+         {
+          "t": ", "
+         },
+         {
+          "t": "itálico",
+          "i": true
+         },
+         {
+          "t": ", "
+         },
+         {
+          "t": "sublinhado",
+          "u": true
+         },
+         {
+          "t": ", "
+         },
+         {
+          "t": "colorido",
+          "cor": "#dc2626"
+         }
+        ],
+        "depois": 10
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "E = mc"
+         },
+         {
+          "t": "2",
+          "pos": "sup"
+         },
+         {
+          "t": " e H"
+         },
+         {
+          "t": "2",
+          "pos": "sub"
+         },
+         {
+          "t": "O"
+         }
+        ],
+        "depois": 10
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Fonte diferente",
+          "fonte": "Latin Modern Mono"
+         }
+        ],
+        "depois": 10
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Um link: "
+         },
+         {
+          "t": "latex-project.org",
+          "link": "https://www.latex-project.org"
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "ajuste": "caixa"
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "titulo_conteudo"
+  },
+  {
+   "id": "4771d905ab",
+   "objetos": [
+    {
+     "id": "cff1f46e5f",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 32.0,
+     "w": 864.0,
+     "h": 52.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 30.0,
+      "cor": "#0f172a",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Fórmulas com LaTeX",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "5315a6af22",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 118.0,
+     "w": 864.0,
+     "h": 366.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 20.0,
+      "cor": "#1e293b",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Escreva a fórmula entre cifrões, no meio do texto: a área do círculo é $A = \\pi r^2$."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Com dois cifrões ela fica em destaque:"
+         }
+        ],
+        "lista": "marcador",
+        "depois": 2
+       },
+       {
+        "alin": "c",
+        "runs": [
+         {
+          "t": "$$\\int_{-\\infty}^{\\infty} e^{-x^2}\\,dx = \\sqrt{\\pi} \\qquad \\sum_{n=1}^{\\infty} \\frac{1}{n^2} = \\frac{\\pi^2}{6}$$"
+         }
+        ],
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Vale o LaTeX matemático inteiro: $\\mathbb{R}^n$, $\\vec{F} = m\\vec{a}$, $\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$…"
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Enquanto você digita aparece o código; ao sair da caixa, o LaTeX compõe a fórmula. Cifrão comum: \\$."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Inserir > Código LaTeX…",
+          "b": true
+         },
+         {
+          "t": " converte itemize, enumerate, blocos, tabelas e figuras do Beamer em objetos do slide."
+         }
+        ],
+        "lista": "marcador"
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "corpo",
+      "ajuste": "reduzir"
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "titulo_conteudo"
+  },
+  {
+   "id": "72d01db4ed",
+   "objetos": [
+    {
+     "id": "e510f517d7",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 32.0,
+     "w": 864.0,
+     "h": 52.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 30.0,
+      "cor": "#0f172a",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Listas e recuos",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "d81f31fa1b",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 118.0,
+     "w": 864.0,
+     "h": 366.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 20.0,
+      "cor": "#1e293b",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Botões de lista na barra: marcadores ou números."
+         }
+        ],
+        "lista": "numero",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Tab desce um nível; Shift+Tab sobe."
+         }
+        ],
+        "lista": "numero",
+        "depois": 4
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Um subitem…"
+         }
+        ],
+        "lista": "marcador",
+        "nivel": 1,
+        "depois": 4
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "…e mais um nível."
+         }
+        ],
+        "lista": "marcador",
+        "nivel": 2,
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Formatar > Espaçamento entre linhas e parágrafos",
+          "b": true
+         },
+         {
+          "t": ": espaço entre linhas, antes e depois; "
+         },
+         {
+          "t": "Recuo e listas…",
+          "i": true
+         },
+         {
+          "t": " ajusta os recuos."
+         }
+        ],
+        "lista": "numero",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "A caixa reduz a letra sozinha para o texto caber (painel da direita, “Ajuste”)."
+         }
+        ],
+        "lista": "numero"
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "corpo",
+      "ajuste": "reduzir"
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "titulo_conteudo"
+  },
+  {
+   "id": "33b6dbe22f",
+   "objetos": [
+    {
+     "id": "4e66481f59",
+     "tipo": "texto",
+     "x": 64.0,
+     "y": 190.0,
+     "w": 560.0,
+     "h": 110.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 40.0,
+      "cor": "#ffffff",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Imagens, formas e tabelas",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "d547f2d2b4",
+     "tipo": "texto",
+     "x": 64.0,
+     "y": 304.0,
+     "w": 560.0,
+     "h": 60.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 20.0,
+      "cor": "#dbeafe",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Figuras vinculadas, conectores, blocos do Beamer"
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "subtitulo",
+      "ajuste": "reduzir"
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "secao"
+  },
+  {
+   "id": "eb666228d2",
+   "objetos": [
+    {
+     "id": "11eadcaab9",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 32.0,
+     "w": 864.0,
+     "h": 52.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 30.0,
+      "cor": "#0f172a",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Imagens e PDFs",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "img_grafico",
+     "tipo": "imagem",
+     "x": 48,
+     "y": 120,
+     "w": 336,
+     "h": 210,
+     "rotacao": 0.0,
+     "props": {
+      "arquivo": "figuras/grafico.pdf",
+      "pagina": 1,
+      "legenda": {
+       "ativa": true,
+       "texto": "Um gráfico em PDF: continua vetorial no PDF final.",
+       "posicao": "abaixo",
+       "numerar": true,
+       "tamanho": 14.0
+      }
+     }
+    },
+    {
+     "id": "img_logo",
+     "tipo": "imagem",
+     "x": 412,
+     "y": 124,
+     "w": 150,
+     "h": 150,
+     "rotacao": 0.0,
+     "props": {
+      "arquivo": "figuras/logo.png",
+      "pagina": 1,
+      "mascara": "elipse",
+      "sombra": true
+     }
+    },
+    {
+     "id": "img_logo_txt",
+     "tipo": "texto",
+     "x": 397,
+     "y": 284,
+     "w": 180,
+     "h": 40,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 13.0,
+      "cor": "#64748b",
+      "alin": "c",
+      "paragrafos": [
+       {
+        "alin": "c",
+        "runs": [
+         {
+          "t": "Recortada no formato de uma elipse, com sombra"
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "ajuste": "caixa"
+     }
+    },
+    {
+     "id": "img_txt",
+     "tipo": "texto",
+     "x": 600,
+     "y": 120,
+     "w": 312,
+     "h": 40,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 16.0,
+      "cor": "#1e293b",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Botão Imagem, arrastar o arquivo para o slide ou Ctrl+V."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "A figura fica ligada ao arquivo: regrave-a e o slide atualiza sozinho."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Duplo clique corta a imagem."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "GIFs animados se mexem na apresentação (GIPHY na seta do botão Imagem)."
+         }
+        ],
+        "lista": "marcador"
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "ajuste": "caixa"
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "titulo"
+  },
+  {
+   "id": "bdf899cd83",
+   "objetos": [
+    {
+     "id": "6cac7c95e7",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 32.0,
+     "w": 864.0,
+     "h": 52.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 30.0,
+      "cor": "#0f172a",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Formas, linhas e conectores",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "f_ideia",
+     "tipo": "forma",
+     "x": 64,
+     "y": 130,
+     "w": 200,
+     "h": 80,
+     "rotacao": 0.0,
+     "props": {
+      "forma": "retarredondado",
+      "raio": 18.0,
+      "preenchimento": "#dbeafe",
+      "contorno": "#2563eb",
+      "espessura": 2.0,
+      "tracejado": "continuo",
+      "fonte": "Montserrat",
+      "tamanho": 22.0,
+      "cor": "#1e293b",
+      "alin": "c",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Ideia"
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "valin": "m"
+     }
+    },
+    {
+     "id": "f_latex",
+     "tipo": "forma",
+     "x": 380,
+     "y": 130,
+     "w": 200,
+     "h": 80,
+     "rotacao": 0.0,
+     "props": {
+      "forma": "retarredondado",
+      "raio": 18.0,
+      "preenchimento": "#2563eb",
+      "contorno": "#2563eb",
+      "espessura": 2.0,
+      "tracejado": "continuo",
+      "fonte": "Montserrat",
+      "tamanho": 22.0,
+      "cor": "#ffffff",
+      "alin": "c",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "LaTeX"
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "valin": "m"
+     }
+    },
+    {
+     "id": "f_pdf",
+     "tipo": "forma",
+     "x": 696,
+     "y": 120,
+     "w": 200,
+     "h": 100,
+     "rotacao": 0.0,
+     "props": {
+      "forma": "elipse",
+      "raio": 18.0,
+      "preenchimento": "#0f172a",
+      "contorno": "#0f172a",
+      "espessura": 2.0,
+      "tracejado": "continuo",
+      "fonte": "Montserrat",
+      "tamanho": 22.0,
+      "cor": "#ffffff",
+      "alin": "c",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "PDF"
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "valin": "m"
+     }
+    },
+    {
+     "id": "s_ideia_latex",
+     "tipo": "caminho",
+     "x": 264.0,
+     "y": 170.0,
+     "w": 116.0,
+     "h": 0.0,
+     "rotacao": 0.0,
+     "props": {
+      "pontos": [
+       [
+        0.0,
+        0.5
+       ],
+       [
+        1.0,
+        0.5
+       ]
+      ],
+      "fechado": false,
+      "curva": false,
+      "seta_ini": "nenhuma",
+      "seta_fim": "triangulo",
+      "preenchimento": "#dbeafe",
+      "contorno": "#0f172a",
+      "espessura": 2.5,
+      "tracejado": "continuo",
+      "liga_ini": {
+       "obj": "f_ideia",
+       "ponto": "e"
+      },
+      "liga_fim": {
+       "obj": "f_latex",
+       "ponto": "o"
+      }
+     }
+    },
+    {
+     "id": "s_latex_pdf",
+     "tipo": "caminho",
+     "x": 580.0,
+     "y": 170.0,
+     "w": 116.0,
+     "h": 0.0,
+     "rotacao": 0.0,
+     "props": {
+      "pontos": [
+       [
+        0.0,
+        0.5
+       ],
+       [
+        1.0,
+        0.5
+       ]
+      ],
+      "fechado": false,
+      "curva": false,
+      "seta_ini": "nenhuma",
+      "seta_fim": "triangulo",
+      "preenchimento": "#dbeafe",
+      "contorno": "#0f172a",
+      "espessura": 2.5,
+      "tracejado": "continuo",
+      "liga_ini": {
+       "obj": "f_latex",
+       "ponto": "e"
+      },
+      "liga_fim": {
+       "obj": "f_pdf",
+       "ponto": "o"
+      }
+     }
+    },
+    {
+     "id": "f_degrade",
+     "tipo": "forma",
+     "x": 64,
+     "y": 262,
+     "w": 160,
+     "h": 100,
+     "rotacao": 0.0,
+     "props": {
+      "forma": "retarredondado",
+      "raio": 18.0,
+      "preenchimento": "#dbeafe",
+      "contorno": "#2563eb",
+      "espessura": 2.0,
+      "tracejado": "continuo",
+      "fonte": "Montserrat",
+      "tamanho": 16.0,
+      "cor": "#1e293b",
+      "alin": "c",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "degradê"
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "degrade": "#2563eb",
+      "degrade_dir": "v",
+      "valin": "m"
+     }
+    },
+    {
+     "id": "f_estrela",
+     "tipo": "forma",
+     "x": 250,
+     "y": 252,
+     "w": 120,
+     "h": 120,
+     "rotacao": 0.0,
+     "props": {
+      "forma": "estrela5",
+      "raio": 18.0,
+      "preenchimento": "#f59e0b",
+      "contorno": "#b45309",
+      "espessura": 2.0,
+      "tracejado": "continuo",
+      "fonte": "Montserrat",
+      "tamanho": 18.0,
+      "cor": "#1e293b",
+      "alin": "c",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": []
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "transparencia": 40,
+      "valin": "m"
+     }
+    },
+    {
+     "id": "f_chave",
+     "tipo": "forma",
+     "x": 396,
+     "y": 262,
+     "w": 30,
+     "h": 100,
+     "rotacao": 0.0,
+     "props": {
+      "forma": "chave_esq",
+      "raio": 18.0,
+      "preenchimento": "",
+      "contorno": "#0f172a",
+      "espessura": 2.5,
+      "tracejado": "continuo",
+      "fonte": "Montserrat",
+      "tamanho": 18.0,
+      "cor": "#1e293b",
+      "alin": "c",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": []
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "valin": "m"
+     }
+    },
+    {
+     "id": "f_txt",
+     "tipo": "texto",
+     "x": 450,
+     "y": 250,
+     "w": 462,
+     "h": 40,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 16.0,
+      "cor": "#1e293b",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Botões Forma e Linha (a setinha ao lado escolhe o tipo); Shift mantém a proporção."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Arraste uma das caixas lá em cima: as setas vão junto.",
+          "b": true
+         },
+         {
+          "t": " Uma linha cuja ponta é solta num ponto azul fica presa à forma."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Duplo clique numa forma escreve dentro dela; numa linha, edita os pontos."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Painel da direita: degradê, sombra, transparência, espelhar, travar."
+         }
+        ],
+        "lista": "marcador"
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "ajuste": "caixa"
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "titulo"
+  },
+  {
+   "id": "8816e2a614",
+   "objetos": [
+    {
+     "id": "a2dd55684a",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 32.0,
+     "w": 864.0,
+     "h": 52.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 30.0,
+      "cor": "#0f172a",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Tabelas e blocos",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "tab_exemplo",
+     "tipo": "tabela",
+     "x": 48,
+     "y": 150,
+     "w": 400,
+     "h": 96.0,
+     "rotacao": 0.0,
+     "props": {
+      "linhas": 4,
+      "colunas": 3,
+      "larg_col": [
+       0.3333333333333333,
+       0.3333333333333333,
+       0.3333333333333333
+      ],
+      "alt_min": 28.0,
+      "celulas": [
+       {
+        "fonte": "Montserrat",
+        "tamanho": 16.0,
+        "cor": "#000000",
+        "alin": "c",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Partícula",
+            "b": true
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 16.0,
+        "cor": "#000000",
+        "alin": "c",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Massa",
+            "b": true
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 16.0,
+        "cor": "#000000",
+        "alin": "c",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Carga",
+            "b": true
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 16.0,
+        "cor": "#000000",
+        "alin": "c",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "$e^-$"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 16.0,
+        "cor": "#000000",
+        "alin": "c",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "0,511 MeV"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 16.0,
+        "cor": "#000000",
+        "alin": "c",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "$-1$"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 16.0,
+        "cor": "#000000",
+        "alin": "c",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "$p$"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 16.0,
+        "cor": "#000000",
+        "alin": "c",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "938,3 MeV"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 16.0,
+        "cor": "#000000",
+        "alin": "c",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "$+1$"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 16.0,
+        "cor": "#000000",
+        "alin": "c",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "$n$"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 16.0,
+        "cor": "#000000",
+        "alin": "c",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "939,6 MeV"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 16.0,
+        "cor": "#000000",
+        "alin": "c",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "$0$"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       }
+      ],
+      "cabecalho": true,
+      "cor_cabecalho": "",
+      "cor_texto_cabecalho": "",
+      "listrado": false,
+      "cor_listra": "#f1f3f4",
+      "bordas": "livro",
+      "preenchimento": "",
+      "contorno": "#000000",
+      "espessura": 1.2,
+      "sem_contorno": false,
+      "tracejado": "continuo",
+      "margem": 4.0,
+      "legenda": {
+       "ativa": true,
+       "texto": "Tabela no estilo do LaTeX (booktabs).",
+       "posicao": "acima",
+       "numerar": true,
+       "tamanho": 14.0
+      }
+     }
+    },
+    {
+     "id": "tab_txt",
+     "tipo": "texto",
+     "x": 48,
+     "y": 360,
+     "w": 400,
+     "h": 40,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 14.0,
+      "cor": "#64748b",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Inserir > Tabela. Tab vai para a próxima célula; a altura das linhas acompanha o texto."
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "ajuste": "caixa"
+     }
+    },
+    {
+     "id": "bl_teorema",
+     "tipo": "tabela",
+     "x": 490,
+     "y": 140,
+     "w": 422,
+     "h": 96.0,
+     "rotacao": 0.0,
+     "props": {
+      "linhas": 2,
+      "colunas": 1,
+      "larg_col": [
+       1.0
+      ],
+      "alt_min": 24.0,
+      "celulas": [
+       {
+        "fonte": "Montserrat",
+        "tamanho": 20.0,
+        "cor": "#1e293b",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Teorema (Pitágoras)"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 20.0,
+        "cor": "#1e293b",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Num triângulo retângulo, ",
+            "i": true
+           },
+           {
+            "t": "$a^2 + b^2 = c^2$.",
+            "i": true
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       }
+      ],
+      "cabecalho": true,
+      "cor_cabecalho": "#2563eb",
+      "cor_texto_cabecalho": "#ffffff",
+      "listrado": false,
+      "cor_listra": "#f1f3f4",
+      "bordas": "nenhuma",
+      "preenchimento": "#eff6ff",
+      "contorno": "#444444",
+      "espessura": 1.0,
+      "sem_contorno": true,
+      "tracejado": "continuo",
+      "bloco": "teorema",
+      "cabecalho_negrito": false,
+      "margem": 4.0
+     }
+    },
+    {
+     "id": "bl_exemplo",
+     "tipo": "tabela",
+     "x": 490,
+     "y": 270,
+     "w": 422,
+     "h": 96.0,
+     "rotacao": 0.0,
+     "props": {
+      "linhas": 2,
+      "colunas": 1,
+      "larg_col": [
+       1.0
+      ],
+      "alt_min": 24.0,
+      "celulas": [
+       {
+        "fonte": "Montserrat",
+        "tamanho": 20.0,
+        "cor": "#1e293b",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Bloco de exemplo"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 20.0,
+        "cor": "#1e293b",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Botão Bloco: os blocos do modelo, como no Beamer (bloco, alerta, exemplo, teorema…)."
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       }
+      ],
+      "cabecalho": true,
+      "cor_cabecalho": "#16a34a",
+      "cor_texto_cabecalho": "#ffffff",
+      "listrado": false,
+      "cor_listra": "#f1f3f4",
+      "bordas": "nenhuma",
+      "preenchimento": "#f0fdf4",
+      "contorno": "#444444",
+      "espessura": 1.0,
+      "sem_contorno": true,
+      "tracejado": "continuo",
+      "bloco": "exemplo",
+      "cabecalho_negrito": false,
+      "margem": 4.0
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "titulo"
+  },
+  {
+   "id": "5b3b05eabd",
+   "objetos": [
+    {
+     "id": "2c054159d2",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 32.0,
+     "w": 864.0,
+     "h": 52.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 30.0,
+      "cor": "#0f172a",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Organizar o slide",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "3e01d513b9",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 118.0,
+     "w": 864.0,
+     "h": 366.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 20.0,
+      "cor": "#1e293b",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Selecione vários com Ctrl+clique ou arrastando um retângulo; Ctrl+G agrupa."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Guias inteligentes aparecem ao arrastar; menu Organizar: alinhar, distribuir, ordem, espelhar."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Exibir > Mostrar régua e Grade (Ctrl+') para posicionar com precisão."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Ctrl+Alt+C / Ctrl+Alt+V copiam a posição e o tamanho de um objeto para outros."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Ctrl+Alt+L trava um objeto no lugar; Ctrl+H localiza e substitui texto."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Ctrl+Alt+1: todos os slides em grade (arraste para reordenar). No painel da esquerda também dá para arrastar."
+         }
+        ],
+        "lista": "marcador"
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "corpo",
+      "ajuste": "reduzir"
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "titulo_conteudo"
+  },
+  {
+   "id": "55b3d6737b",
+   "objetos": [
+    {
+     "id": "f5ee474723",
+     "tipo": "texto",
+     "x": 64.0,
+     "y": 190.0,
+     "w": 560.0,
+     "h": 110.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 40.0,
+      "cor": "#ffffff",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Animações e apresentação",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "e9ddcac0e0",
+     "tipo": "texto",
+     "x": 64.0,
+     "y": 304.0,
+     "w": 560.0,
+     "h": 60.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 20.0,
+      "cor": "#dbeafe",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Do editor para a tela cheia e para o PDF"
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "subtitulo",
+      "ajuste": "reduzir"
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "secao"
+  },
+  {
+   "id": "620d6e5792",
+   "objetos": [
+    {
+     "id": "5a40d51dce",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 32.0,
+     "w": 864.0,
+     "h": 52.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 30.0,
+      "cor": "#0f172a",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Animações",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "anim_txt",
+     "tipo": "texto",
+     "x": 48,
+     "y": 120,
+     "w": 420,
+     "h": 40,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 18.0,
+      "cor": "#1e293b",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Botão "
+         },
+         {
+          "t": "Animar",
+          "b": true
+         },
+         {
+          "t": " abre o painel de animações."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Selecione um objeto e clique em + Animar: ele aparece num clique."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Efeitos: aparecer, esmaecer, deslizar, zoom; ao clicar, junto ou depois da anterior."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Aperte Shift+F5 agora e clique: os três quadros entram um a um.",
+          "b": true,
+          "cor": "#2563eb"
+         }
+        ],
+        "lista": "marcador"
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "ajuste": "caixa"
+     }
+    },
+    {
+     "id": "anim_1",
+     "tipo": "forma",
+     "x": 520,
+     "y": 130,
+     "w": 392,
+     "h": 80,
+     "rotacao": 0.0,
+     "props": {
+      "forma": "retarredondado",
+      "raio": 18.0,
+      "preenchimento": "#dbeafe",
+      "contorno": "#2563eb",
+      "espessura": 2.0,
+      "tracejado": "continuo",
+      "fonte": "Montserrat",
+      "tamanho": 20.0,
+      "cor": "#1e293b",
+      "alin": "c",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "1º clique: aparece"
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "valin": "m"
+     }
+    },
+    {
+     "id": "anim_2",
+     "tipo": "forma",
+     "x": 520,
+     "y": 240,
+     "w": 392,
+     "h": 80,
+     "rotacao": 0.0,
+     "props": {
+      "forma": "retarredondado",
+      "raio": 18.0,
+      "preenchimento": "#2563eb",
+      "contorno": "#2563eb",
+      "espessura": 2.0,
+      "tracejado": "continuo",
+      "fonte": "Montserrat",
+      "tamanho": 20.0,
+      "cor": "#ffffff",
+      "alin": "c",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "2º clique: esmaece"
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "valin": "m"
+     }
+    },
+    {
+     "id": "anim_3",
+     "tipo": "forma",
+     "x": 520,
+     "y": 350,
+     "w": 392,
+     "h": 80,
+     "rotacao": 0.0,
+     "props": {
+      "forma": "retarredondado",
+      "raio": 18.0,
+      "preenchimento": "#0f172a",
+      "contorno": "#0f172a",
+      "espessura": 2.0,
+      "tracejado": "continuo",
+      "fonte": "Montserrat",
+      "tamanho": 20.0,
+      "cor": "#ffffff",
+      "alin": "c",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "3º clique: desliza"
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "valin": "m"
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "titulo",
+   "animacoes": [
+    {
+     "obj": "anim_1",
+     "tipo": "entrada",
+     "efeito": "aparecer",
+     "direcao": "esquerda",
+     "inicio": "clique",
+     "duracao": 0.5
+    },
+    {
+     "obj": "anim_2",
+     "tipo": "entrada",
+     "efeito": "esmaecer",
+     "direcao": "esquerda",
+     "inicio": "clique",
+     "duracao": 0.5
+    },
+    {
+     "obj": "anim_3",
+     "tipo": "entrada",
+     "efeito": "deslizar",
+     "direcao": "direita",
+     "inicio": "clique",
+     "duracao": 0.5
+    }
+   ]
+  },
+  {
+   "id": "d859af0cb5",
+   "objetos": [
+    {
+     "id": "2df2b62b15",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 32.0,
+     "w": 864.0,
+     "h": 52.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 30.0,
+      "cor": "#0f172a",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Apresentar e exportar",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "95256e7e8f",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 118.0,
+     "w": 864.0,
+     "h": 366.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 20.0,
+      "cor": "#1e293b",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "F5 apresenta do início; Shift+F5, do slide atual. Setas, espaço ou clique avançam."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Na apresentação: L = ponteiro laser, D = caneta, H = marca-texto, E = borracha, Esc sai."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Ctrl+E exporta o PDF: uma página por clique das animações (como no Beamer) ou só o slide completo."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Arquivo > Exportar PDF (slides específicos)… e Slide > Ocultar/mostrar o slide escolhem o que vai para o PDF."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Sem abrir a janela: "
+         },
+         {
+          "t": "PowerTeX.exe --exportar projeto.slx saida.pdf --png pasta",
+          "fonte": "Latin Modern Mono"
+         }
+        ],
+        "lista": "marcador"
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "corpo",
+      "ajuste": "reduzir"
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "titulo_conteudo"
+  },
+  {
+   "id": "c98ff2de6e",
+   "objetos": [
+    {
+     "id": "3fe8baa7e6",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 32.0,
+     "w": 864.0,
+     "h": 52.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 30.0,
+      "cor": "#0f172a",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Modelos, estilos e tema",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "24416285ef",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 118.0,
+     "w": 864.0,
+     "h": 366.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 20.0,
+      "cor": "#1e293b",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Botão Estilo: capa, título e conteúdo, seção, encerramento… (vêm do modelo PowerTeX)."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Botão Mestre: o que estiver no slide mestre aparece em todos os slides (logo, rodapé)."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Tema: fundo, fonte e cores dos objetos novos. Arquivo > Modelo troca o visual inteiro."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Duplo clique no número do slide: tamanho, cor e posição da numeração."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Arquivo > Tamanho do slide…: 16:9, 4:3, A4 ou personalizado."
+         }
+        ],
+        "lista": "marcador"
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "corpo",
+      "ajuste": "reduzir"
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "titulo_conteudo"
+  },
+  {
+   "id": "2d81c03ad2",
+   "objetos": [
+    {
+     "id": "10e20c221d",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 32.0,
+     "w": 864.0,
+     "h": 52.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 30.0,
+      "cor": "#0f172a",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Seu trabalho fica guardado",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "5190d09cdc",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 118.0,
+     "w": 864.0,
+     "h": 366.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 20.0,
+      "cor": "#1e293b",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "O projeto se salva sozinho enquanto você trabalha (Arquivo > Salvar automaticamente)."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Arquivo > Histórico de versões… (Ctrl+Alt+Shift+H): volte a qualquer versão anterior."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Se o programa fechar sem querer, na próxima vez ele oferece recuperar o trabalho."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "O .slx é texto: se outro programa, ou uma IA, mudar o arquivo, o PowerTeX recarrega na hora."
+         }
+        ],
+        "lista": "marcador",
+        "depois": 6
+       },
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Exibir > Idioma (Language): português ou inglês."
+         }
+        ],
+        "lista": "marcador"
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "corpo",
+      "ajuste": "reduzir"
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "titulo_conteudo"
+  },
+  {
+   "id": "1ed2b1edea",
+   "objetos": [
+    {
+     "id": "aa14b87590",
+     "tipo": "texto",
+     "x": 48.0,
+     "y": 32.0,
+     "w": 864.0,
+     "h": 52.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 30.0,
+      "cor": "#0f172a",
+      "alin": "e",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Atalhos úteis",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "tab_atalhos",
+     "tipo": "tabela",
+     "x": 48,
+     "y": 120,
+     "w": 864,
+     "h": 96.0,
+     "rotacao": 0.0,
+     "props": {
+      "linhas": 6,
+      "colunas": 4,
+      "larg_col": [
+       0.2,
+       0.3,
+       0.2,
+       0.3
+      ],
+      "alt_min": 40.0,
+      "celulas": [
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Ctrl+M",
+            "b": true,
+            "cor": "#2563eb"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "novo slide"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "F5 / Shift+F5",
+            "b": true,
+            "cor": "#2563eb"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "apresentar"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Ctrl+D",
+            "b": true,
+            "cor": "#2563eb"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "duplicar"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Ctrl+H",
+            "b": true,
+            "cor": "#2563eb"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "localizar e substituir"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Ctrl+Z / Y",
+            "b": true,
+            "cor": "#2563eb"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "desfazer / refazer"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Ctrl+K",
+            "b": true,
+            "cor": "#2563eb"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "link"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Ctrl+G",
+            "b": true,
+            "cor": "#2563eb"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "agrupar"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Alt+/",
+            "b": true,
+            "cor": "#2563eb"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "procurar nos menus"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Ctrl+E",
+            "b": true,
+            "cor": "#2563eb"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "exportar PDF"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Ctrl+Shift+. / ,",
+            "b": true,
+            "cor": "#2563eb"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "aumentar / diminuir a letra"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "Ctrl+0",
+            "b": true,
+            "cor": "#2563eb"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "ajustar o zoom"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "F1",
+            "b": true,
+            "cor": "#2563eb"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       },
+       {
+        "fonte": "Montserrat",
+        "tamanho": 17.0,
+        "cor": "#000000",
+        "alin": "e",
+        "paragrafos": [
+         {
+          "alin": null,
+          "runs": [
+           {
+            "t": "ajuda"
+           }
+          ]
+         }
+        ],
+        "ajuste": "nenhum"
+       }
+      ],
+      "cabecalho": false,
+      "cor_cabecalho": "",
+      "cor_texto_cabecalho": "",
+      "listrado": false,
+      "cor_listra": "#f1f3f4",
+      "bordas": "livro",
+      "preenchimento": "",
+      "contorno": "#000000",
+      "espessura": 1.2,
+      "sem_contorno": false,
+      "tracejado": "continuo",
+      "margem": 6.0
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "titulo"
+  },
+  {
+   "id": "0d944aa6ca",
+   "objetos": [
+    {
+     "id": "f2f4a9ba56",
+     "tipo": "texto",
+     "x": 80.0,
+     "y": 250.0,
+     "w": 800.0,
+     "h": 72.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 46.0,
+      "cor": "#ffffff",
+      "alin": "c",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Bons slides!",
+          "b": true
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "titulo",
+      "ajuste": "reduzir",
+      "fmt_vazio": {
+       "b": true
+      }
+     }
+    },
+    {
+     "id": "15425e0a94",
+     "tipo": "texto",
+     "x": 80.0,
+     "y": 330.0,
+     "w": 800.0,
+     "h": 40.0,
+     "rotacao": 0.0,
+     "props": {
+      "fonte": "Montserrat",
+      "tamanho": 20.0,
+      "cor": "#94a3b8",
+      "alin": "c",
+      "paragrafos": [
+       {
+        "alin": null,
+        "runs": [
+         {
+          "t": "Ajuda > Tutorial abre este projeto de novo · F1: atalhos e dicas"
+         }
+        ]
+       }
+      ],
+      "cor_marcador": "#2563eb",
+      "papel": "subtitulo",
+      "ajuste": "reduzir"
+     }
+    }
+   ],
+   "fundo": null,
+   "sem_mestre": false,
+   "layout": "encerramento"
+  }
+ ],
+ "colados": {}
+}

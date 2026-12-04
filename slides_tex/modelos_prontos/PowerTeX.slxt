@@ -1,0 +1,619 @@
+{
+ "versao": 1,
+ "largura": 960.0,
+ "altura": 540.0,
+ "tema": {
+  "fundo": "#ffffff",
+  "fonte": "Montserrat",
+  "cor_texto": "#1e293b",
+  "tamanho": 20.0,
+  "forma_preenchimento": "#dbeafe",
+  "forma_contorno": "#2563eb",
+  "cor_linha": "#0f172a",
+  "cor_marcador": "#2563eb",
+  "marcador": "",
+  "blocos": {
+   "padrao": {
+    "nome": "Bloco",
+    "cor_titulo": "#2563eb",
+    "cor_corpo": "#eff6ff"
+   },
+   "alerta": {
+    "nome": "Bloco de alerta",
+    "cor_titulo": "#dc2626",
+    "cor_corpo": "#fef2f2"
+   },
+   "exemplo": {
+    "nome": "Bloco de exemplo",
+    "cor_titulo": "#16a34a",
+    "cor_corpo": "#f0fdf4"
+   },
+   "definicao": {
+    "nome": "Definição",
+    "cor_titulo": "#1e3a8a",
+    "cor_corpo": "#eff6ff",
+    "italico": true
+   },
+   "teorema": {
+    "nome": "Teorema",
+    "cor_titulo": "#2563eb",
+    "cor_corpo": "#eff6ff",
+    "italico": true
+   },
+   "lema": {
+    "nome": "Lema",
+    "cor_titulo": "#2563eb",
+    "cor_corpo": "#eff6ff",
+    "italico": true
+   },
+   "corolario": {
+    "nome": "Corolário",
+    "cor_titulo": "#2563eb",
+    "cor_corpo": "#eff6ff",
+    "italico": true
+   },
+   "proposicao": {
+    "nome": "Proposição",
+    "cor_titulo": "#1e3a8a",
+    "cor_corpo": "#eff6ff",
+    "italico": true
+   }
+  },
+  "idioma": "pt"
+ },
+ "mestre": {
+  "id": "m",
+  "objetos": [
+   {
+    "id": "ptx_traco",
+    "tipo": "forma",
+    "x": 48,
+    "y": 92,
+    "w": 56,
+    "h": 5,
+    "rotacao": 0.0,
+    "props": {
+     "forma": "retarredondado",
+     "preenchimento": "#2563eb",
+     "sem_contorno": true,
+     "paragrafos": [
+      {
+       "alin": null,
+       "runs": []
+      }
+     ],
+     "raio": 2.5
+    }
+   }
+  ],
+  "fundo": null,
+  "sem_mestre": false,
+  "layout": ""
+ },
+ "numeracao": {
+  "ativa": true,
+  "posicao": "dir_baixo",
+  "inicio": 1,
+  "pular_capa": false,
+  "tamanho": 12.0,
+  "formato": "n",
+  "cor": "#64748b",
+  "fonte": "Montserrat",
+  "margem_x": 40.0,
+  "margem_y": 22.0
+ },
+ "estilos": {
+  "capa": {
+   "nome": "Capa",
+   "fundo": null,
+   "numerar": false,
+   "caixas": [
+    {
+     "papel": "titulo",
+     "x": 64,
+     "y": 160,
+     "w": 500,
+     "h": 104,
+     "tam": 40.0,
+     "alin": "e",
+     "negrito": true,
+     "cor": "#0f172a",
+     "fonte": "Montserrat",
+     "reduzir": true
+    },
+    {
+     "papel": "subtitulo",
+     "x": 64,
+     "y": 272,
+     "w": 500,
+     "h": 56,
+     "tam": 22.0,
+     "alin": "e",
+     "negrito": false,
+     "cor": "#64748b",
+     "fonte": "Montserrat",
+     "reduzir": true
+    },
+    {
+     "papel": "autor",
+     "x": 64,
+     "y": 380,
+     "w": 500,
+     "h": 28,
+     "tam": 18.0,
+     "alin": "e",
+     "negrito": true,
+     "cor": "#1e293b",
+     "fonte": "Montserrat"
+    },
+    {
+     "papel": "data",
+     "x": 64,
+     "y": 412,
+     "w": 500,
+     "h": 26,
+     "tam": 16.0,
+     "alin": "e",
+     "negrito": false,
+     "cor": "#64748b",
+     "fonte": "Montserrat"
+    }
+   ],
+   "mestre": {
+    "id": "estilo:capa",
+    "objetos": [
+     {
+      "id": "ptx_capa_traco",
+      "tipo": "forma",
+      "x": 64,
+      "y": 138,
+      "w": 56,
+      "h": 6,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "preenchimento": "#2563eb",
+       "sem_contorno": true,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "raio": 3.0
+      }
+     },
+     {
+      "id": "ptx_capa_degrau1",
+      "tipo": "forma",
+      "x": 600.0,
+      "y": 448.3,
+      "w": 38.5,
+      "h": 21.7,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 4.3,
+       "preenchimento": "#2563eb",
+       "contorno": "#ffffff",
+       "espessura": 3.9,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 70
+      }
+     },
+     {
+      "id": "ptx_capa_degrau2",
+      "tipo": "forma",
+      "x": 623.8,
+      "y": 419.775,
+      "w": 65.45,
+      "h": 36.75,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 7.4,
+       "preenchimento": "#2563eb",
+       "contorno": "#ffffff",
+       "espessura": 3.9,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 50
+      }
+     },
+     {
+      "id": "ptx_capa_degrau3",
+      "tipo": "forma",
+      "x": 664.4,
+      "y": 371.125,
+      "w": 111.3,
+      "h": 62.64999999999999,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 12.5,
+       "preenchimento": "#2563eb",
+       "contorno": "#ffffff",
+       "espessura": 3.9,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 25
+      }
+     },
+     {
+      "id": "ptx_capa_degrau4",
+      "tipo": "forma",
+      "x": 733.35,
+      "y": 288.525,
+      "w": 189.17499999999998,
+      "h": 106.39999999999999,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 21.3,
+       "preenchimento": "#2563eb",
+       "contorno": "#ffffff",
+       "espessura": 3.9,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ]
+      }
+     }
+    ],
+    "fundo": null,
+    "sem_mestre": false,
+    "layout": ""
+   }
+  },
+  "titulo_conteudo": {
+   "nome": "Título e conteúdo",
+   "fundo": null,
+   "numerar": true,
+   "caixas": [
+    {
+     "papel": "titulo",
+     "x": 48,
+     "y": 32,
+     "w": 864.0,
+     "h": 52,
+     "tam": 30.0,
+     "alin": "e",
+     "negrito": true,
+     "cor": "#0f172a",
+     "fonte": "Montserrat",
+     "reduzir": true
+    },
+    {
+     "papel": "corpo",
+     "x": 48,
+     "y": 118,
+     "w": 864.0,
+     "h": 366.0,
+     "tam": 20.0,
+     "alin": "e",
+     "negrito": false,
+     "cor": "",
+     "fonte": "Montserrat",
+     "lista": true,
+     "reduzir": true,
+     "recuo": 30,
+     "suspenso": 20
+    }
+   ],
+   "mestre": null
+  },
+  "secao": {
+   "nome": "Título da seção",
+   "fundo": "#2563eb",
+   "numerar": false,
+   "caixas": [
+    {
+     "papel": "titulo",
+     "x": 64,
+     "y": 190,
+     "w": 560,
+     "h": 110,
+     "tam": 40.0,
+     "alin": "e",
+     "negrito": true,
+     "cor": "#ffffff",
+     "fonte": "Montserrat",
+     "reduzir": true
+    },
+    {
+     "papel": "subtitulo",
+     "x": 64,
+     "y": 304,
+     "w": 560,
+     "h": 60,
+     "tam": 20.0,
+     "alin": "e",
+     "negrito": false,
+     "cor": "#dbeafe",
+     "fonte": "Montserrat",
+     "reduzir": true
+    }
+   ],
+   "mestre": {
+    "id": "estilo:secao",
+    "objetos": [
+     {
+      "id": "ptx_secao_degrau1",
+      "tipo": "forma",
+      "x": 640.0,
+      "y": 451.4,
+      "w": 33.0,
+      "h": 18.6,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 3.7,
+       "preenchimento": "#ffffff",
+       "contorno": "#2563eb",
+       "espessura": 3.3,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 70
+      }
+     },
+     {
+      "id": "ptx_secao_degrau2",
+      "tipo": "forma",
+      "x": 660.4,
+      "y": 426.95,
+      "w": 56.099999999999994,
+      "h": 31.5,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 6.3,
+       "preenchimento": "#ffffff",
+       "contorno": "#2563eb",
+       "espessura": 3.3,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 50
+      }
+     },
+     {
+      "id": "ptx_secao_degrau3",
+      "tipo": "forma",
+      "x": 695.2,
+      "y": 385.25,
+      "w": 95.4,
+      "h": 53.699999999999996,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 10.7,
+       "preenchimento": "#ffffff",
+       "contorno": "#2563eb",
+       "espessura": 3.3,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 25
+      }
+     },
+     {
+      "id": "ptx_secao_degrau4",
+      "tipo": "forma",
+      "x": 754.3,
+      "y": 314.45,
+      "w": 162.14999999999998,
+      "h": 91.19999999999999,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 18.2,
+       "preenchimento": "#ffffff",
+       "contorno": "#2563eb",
+       "espessura": 3.3,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ]
+      }
+     }
+    ],
+    "fundo": null,
+    "sem_mestre": false,
+    "layout": ""
+   }
+  },
+  "titulo": {
+   "nome": "Só o título",
+   "fundo": null,
+   "numerar": true,
+   "caixas": [
+    {
+     "papel": "titulo",
+     "x": 48,
+     "y": 32,
+     "w": 864.0,
+     "h": 52,
+     "tam": 30.0,
+     "alin": "e",
+     "negrito": true,
+     "cor": "#0f172a",
+     "fonte": "Montserrat",
+     "reduzir": true
+    }
+   ],
+   "mestre": null
+  },
+  "encerramento": {
+   "nome": "Encerramento",
+   "fundo": "#0f172a",
+   "numerar": false,
+   "caixas": [
+    {
+     "papel": "titulo",
+     "x": 80,
+     "y": 250,
+     "w": 800.0,
+     "h": 72,
+     "tam": 46.0,
+     "alin": "c",
+     "negrito": true,
+     "cor": "#ffffff",
+     "fonte": "Montserrat",
+     "reduzir": true
+    },
+    {
+     "papel": "subtitulo",
+     "x": 80,
+     "y": 330,
+     "w": 800.0,
+     "h": 40,
+     "tam": 20.0,
+     "alin": "c",
+     "negrito": false,
+     "cor": "#94a3b8",
+     "fonte": "Montserrat",
+     "reduzir": true
+    }
+   ],
+   "mestre": {
+    "id": "estilo:encerramento",
+    "objetos": [
+     {
+      "id": "ptx_fim_degrau1",
+      "tipo": "forma",
+      "x": 400.0,
+      "y": 139.46,
+      "w": 18.7,
+      "h": 10.54,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 2.1,
+       "preenchimento": "#2563eb",
+       "contorno": "#0f172a",
+       "espessura": 1.9,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 70
+      }
+     },
+     {
+      "id": "ptx_fim_degrau2",
+      "tipo": "forma",
+      "x": 411.56,
+      "y": 125.605,
+      "w": 31.79,
+      "h": 17.849999999999998,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 3.6,
+       "preenchimento": "#2563eb",
+       "contorno": "#0f172a",
+       "espessura": 1.9,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 50
+      }
+     },
+     {
+      "id": "ptx_fim_degrau3",
+      "tipo": "forma",
+      "x": 431.28,
+      "y": 101.975,
+      "w": 54.06,
+      "h": 30.429999999999996,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 6.1,
+       "preenchimento": "#2563eb",
+       "contorno": "#0f172a",
+       "espessura": 1.9,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ],
+       "transparencia": 25
+      }
+     },
+     {
+      "id": "ptx_fim_degrau4",
+      "tipo": "forma",
+      "x": 464.77,
+      "y": 61.855000000000004,
+      "w": 91.88499999999999,
+      "h": 51.68,
+      "rotacao": 0.0,
+      "props": {
+       "forma": "retarredondado",
+       "raio": 10.3,
+       "preenchimento": "#2563eb",
+       "contorno": "#0f172a",
+       "espessura": 1.9,
+       "paragrafos": [
+        {
+         "alin": null,
+         "runs": []
+        }
+       ]
+      }
+     }
+    ],
+    "fundo": null,
+    "sem_mestre": false,
+    "layout": ""
+   }
+  },
+  "branco": {
+   "nome": "Em branco",
+   "fundo": null,
+   "numerar": true,
+   "caixas": [],
+   "mestre": {
+    "id": "estilo:branco",
+    "objetos": [],
+    "fundo": null,
+    "sem_mestre": false,
+    "layout": ""
+   }
+  }
+ }
+}
